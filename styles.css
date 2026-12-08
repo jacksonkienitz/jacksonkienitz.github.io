@@ -40,7 +40,7 @@ header::after {
   width: 60%;
   height: 200px;
 
-  background: rgba(49, 17, 0, 0.03);
+  background: rgba(49, 17, 0, 0.02);
 
   mask-image:
     linear-gradient(to right,
