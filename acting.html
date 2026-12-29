@@ -2,8 +2,16 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <meta name="description" content="Personal Website
-    and Portfolio of Jackson Kienitz - Acting Video Page">
+    <meta name="description" content="Jackson Kienitz's Acting Portfolio">
+    <!-- Preview shown when the link is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jackson Kienitz - Acting">
+    <meta property="og:description" content="Jackson Kienitz's Acting Portfolio">
+    <meta property="og:url" content="https://jacksonkienitz.com/acting.html">
+    <meta property="og:image" content="https://jacksonkienitz.com/assets/stills/town-and-city-1.jpg">
+    <meta property="og:image:width" content="1400">
+    <meta property="og:image:height" content="849">
+    <meta name="twitter:card" content="summary_large_image">
     <meta http-equiv="author" content="Jackson Kienitz">
     <meta name="keywords" content="jackson, kienitz, videos, actor,
     writer, theatre, wylder, film, portfolio">
@@ -44,242 +52,521 @@
     </ul>
   </header>
   <hr>
-  <main>
-    <div class="content">
-    <div class="acting-content">
-    <p><center><a href="resume.html">→ View my acting resume</a></center></p>
-    <br>
-    <div class="acting-vids-stills-container">
-    <div class="acting-videos-container">
-    <h1>FILM</h1>
-    <details open>
-      <summary>ACTING REEL</summary>
-      <br>
-      <center><iframe width="90%" height="288"
-      src="https://www.youtube.com/embed/qdyy8xhmL9M?si=qKG9LinHT4T3Pgb_?rel=0&amp;modestbranding=1"
-        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-        clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-      </iframe></center>
-    </details>
-    <details open>
-      <summary><i>WHEN WE'RE BACK</i>. Short Film. 18min.</summary>
-      <br>
-      <center><iframe width="90%" height="288"
-      src="https://www.youtube.com/embed/hsr-pP_u18k?si=Gb8y_FLXk16kOOZC?rel=0&amp;modestbranding=1"
-        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-        clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-      </iframe></center>
-      <!--OLD LINK<a href="https://www.rcs.ac.uk/festivals/event/when-were-back/" target="_blank" rel="noopener noreferrer">
-        <img src="images/when-were-back-thumb.jpeg" style="max-width: 100%" alt="Publicity Shot for When We're Back">
-      </a>-->
-<br>
-<br>
-Holly and Louise, longtime friends from university, rediscover their friendship while on holiday with their respective partners, Jake and Logan. Bad banter and miscommunication quickly cloud this quiet reunion.
-<br>
-<br>
-Created in ensemble by George Airey, Lucy Doig, Jackson Kienitz, and Ariela Nazar-Rosen, at the Royal Conservatoire of Scotland, 2023.<br>
-<br>
-    </details>
-    <details open>
-      <summary><i>THE SPEECH WRITER</i>. Solo-Performance. 22min.</summary>
-      <br>
-      <center><iframe width="90%" height="288"
-      src="https://www.youtube.com/embed/5eeNWuarC-E?rel=0&amp;modestbranding=1"
-        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-        clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-      </iframe></center>
-<br>
-<br>
-A portrait of a political aide, who, assuming different alter-egos, writes speeches for multiple public figures.<br>
-<br>
-Written, Directed, and Performed by Jackson Kienitz.<br>
-<br>
-Developed & filmed during Spring 2021, as part of my senior thesis in solo-performance,
-within the theatre department of Columbia University.<br>
-<br>
-    </details>
-    <details>
-      <summary><i>VINO DOLCE</i>. Dance. 3min.</summary>
-<br>
-<center><iframe width="90%" height="288"
-src="https://www.youtube.com/embed/MbtISLTGcSY?rel=0&amp;modestbranding=1"
-title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe></center>
-Performances by The Kienitz's.<br>
-Created by Jackson Kienitz (one of the Kienitz's).<br>
-Music by Esquivel!<br>
-<br>
-    </details>
-    <details>
-      <summary><i>Jeremiah-Open-Mic-7-17-20.mp4</i>. Parody. 3min.</summary>
-<br>
-<center><iframe width="90%" height="288"
-src="https://www.youtube.com/embed/v3J1gPtNaas?rel=0&amp;modestbranding=1"
-title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe></center>
-<br>
-This video is about Jeremiah Open Mic 7 17 20.<br>
-<br>
-    </details>
-    <details>
-      <summary><i>Streamer RIPS into Barbie over BROKEN game!</i>. Parody. 3min.</summary>
-<br>
-<center><iframe width="90%" height="288"
-src="https://www.youtube.com/embed/6SAdh6b1bvE?rel=0&amp;modestbranding=1"
-title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe></center>
-<br>
-&emsp;&emsp;          ive had enough of this fcking game... fix it matttel inc. LISTEN to your fanbase and FIX IT <br>
-<br>
-&emsp;&emsp;          Edited with Barbie Video Mixer.<br>
-<br>
-    </details>
+
+<!-- ============ VIDEOS + STILLS ============ -->
+<style>
+  .pf {
+    /* Change the look here */
+    --pf-bg: linear-gradient(to right, rgb(255, 246, 242), #f3edea, rgb(255, 246, 242));
+    --pf-text: #000;
+    --pf-muted: rgb(49 17 0 / .72);
+    --pf-red: rgb(239, 40, 40);
+    --pf-margin: 10%;         /* empty space on each side, so the content fills 80% */
+    --pf-gap: 24px;           /* space between tiles */
+
+    --pf-split: 0.6667;       /* starting width of the left column */
+    --pf-around: 180px;       /* header + footer height; the script measures the real value */
+    --pf-gutter: 24px;        /* space beside the drag bar */
+
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    height: calc(100vh - var(--pf-around));
+    height: calc(100dvh - var(--pf-around));
+    min-height: 420px;
+    padding: 0 calc(var(--pf-margin) - var(--pf-gutter)) 0 var(--pf-margin);
+    background: var(--pf-bg);
+    color: var(--pf-text);
+    font-family: "Cormorant", Cormorant, Garamond, serif;
+    line-height: 1.3;
+  }
+  .pf *, .pf *::before, .pf *::after { box-sizing: border-box; }
+
+  /* Columns: each one scrolls by itself */
+  .pf-col {
+    --pf-cols: 2;
+    flex: var(--pf-split) 1 calc(var(--pf-gutter) + var(--pf-gap));   /* the extra gap makes gifs and stills start the same size */
+    min-width: 0;
+    padding: 32px var(--pf-gutter) 48px 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    outline: none;
+    scrollbar-width: none;    /* hidden, but the column still scrolls */
+  }
+  .pf-col::-webkit-scrollbar { display: none; }
+  .pf-col.pf-stills { --pf-cols: 1; flex: calc(1 - var(--pf-split)) 1 var(--pf-gutter); }
+
+  .pf-grid {
+    display: grid;
+    grid-template-columns: repeat(var(--pf-cols), minmax(0, 1fr));
+    gap: var(--pf-gap);
+  }
+
+  .pf img, .pf video, .pf iframe { display: block; width: 100%; max-width: none; margin: 0; border: 0; }
+  /* Stills keep their own proportions: same width, varying height */
+  .pf-stills .pf-grid { display: block; columns: var(--pf-cols); column-gap: var(--pf-gap); }
+  .pf-stills figure { position: relative; margin: 0 0 var(--pf-gap); break-inside: avoid; }
+  .pf-stills a { display: block; color: inherit; text-decoration: none; }
+  .pf-stills a:focus-visible { outline: 2px solid var(--pf-red); outline-offset: -2px; }
+  .pf-stills img { height: auto; }
+
+  /* Credits fade in over the photo on hover, or on tap for touch screens */
+  .pf-stills figcaption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 56px 16px 12px;
+    background: linear-gradient(to top, rgb(20 7 0 / .75), transparent);
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.25;
+    text-align: right;
+    opacity: 0;
+    transition: opacity .25s ease;
+  }
+  .pf-stills figure.show-credit figcaption, .pf-stills a:focus-visible figcaption { opacity: 1; }
+  @media (hover: hover) { .pf-stills figure:hover figcaption { opacity: 1; } }
+
+  /* Drag bar */
+  .pf-bar {
+    flex: 0 0 24px;
+    position: relative;
+    cursor: col-resize;
+    touch-action: none;
+    outline: none;
+  }
+  .pf-bar::after {
+    content: "";
+    position: absolute;
+    left: 0; top: 50%;
+    width: 1px; height: 64px;
+    transform: translateY(-50%);
+    background: rgb(49 17 0 / .5);
+    transition: height .25s ease, background-color .25s ease;
+  }
+  .pf-bar:hover::after, .pf-bar:focus-visible::after, .pf.is-dragging .pf-bar::after { height: calc(100% - 64px); background: var(--pf-red); }
+  .pf.is-dragging { cursor: col-resize; user-select: none; -webkit-user-select: none; }
+  .pf.is-dragging .pf-col { pointer-events: none; }
+
+  /* Video tiles */
+  .pf-tile { position: relative; min-width: 0; }
+  .pf-tile:not(.is-open) { cursor: pointer; }
+  .pf-media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #1c1512; }
+  .pf-media img, .pf-media video, .pf-media iframe { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+  .pf-media .pf-player { object-fit: contain; background: #1c1512; }
+
+  .pf-text { position: relative; padding-top: 12px; }
+  .pf h3 { margin: 0; font: inherit; font-size: 24px; font-style: italic; line-height: 1.2; text-transform: none; overflow-wrap: anywhere; color: inherit; transition: color .1s; }
+  .pf-tile:not(.is-open):hover h3 { color: var(--pf-red); }
+  .pf-text p { margin: 2px 0 0; font-size: 19px; color: var(--pf-muted); }
+  .pf-long { display: none; }
+
+  /* Play button: covers the whole gif, with a plain triangle in the centre */
+  .pf button { appearance: none; margin: 0; padding: 0; border: 0; border-radius: 0; cursor: pointer; }
+  .pf-play {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    background: rgb(49 17 0 / .3);
+    opacity: 0;
+    transition: opacity .25s ease;
+  }
+  .pf-play::before {
+    content: "";
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 44px; height: 52px;
+    transform: translate(-33.3%, -50%);     /* centres the triangle by weight, not by its box */
+    background: rgb(255, 246, 242);
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+  }
+  .pf-tile:hover .pf-play, .pf-play:focus-visible { opacity: 1; }
+  .pf-play:focus-visible { outline: 2px solid var(--pf-red); outline-offset: -2px; }
+  @media (hover: none) { .pf-play { opacity: 1; background: rgb(49 17 0 / .12); } }
+
+  /* Expanded tile */
+  .pf-tile.is-open { grid-column: 1 / -1; order: -1; }
+  .pf-col.is-feed .pf-tile.is-open { order: 0; }
+  .is-open .pf-play { display: none; }
+  .is-open .pf-text { padding-top: 20px; }
+  .pf .is-open h3 { padding-right: 56px; }   /* room for the close button */
+  .pf .is-open h3 { font-size: 32px; }
+  .is-open .pf-long { display: block; margin-top: 18px; }
+  .is-open .pf-long p { margin: 0 0 12px; font-size: 22px; color: var(--pf-text); }
+  .is-open .pf-long p:last-child { margin-bottom: 0; }
+  .pf .pf-close { position: absolute; right: -10px; top: 18px; width: 40px; height: 40px; background: none; color: var(--pf-text); transition: color .1s; }
+  .pf .pf-close:hover { color: var(--pf-red); }
+  .pf .pf-close:focus-visible { outline: 1px solid var(--pf-red); outline-offset: -4px; }
+  .pf-close::before, .pf-close::after {
+    content: "";
+    position: absolute;
+    left: 8px; top: 19px;
+    width: 24px; height: 1.5px;
+    background: currentColor;
+    transform: rotate(45deg);
+  }
+  .pf-close::after { transform: rotate(-45deg); }
+
+  /* Phones: too narrow for two columns, so stack them (keep in step with the script) */
+  @media (max-width: 719px) {
+    .pf { --pf-margin: 6%; --pf-gutter: 0px; display: block; height: auto; }
+    .pf-col { overflow: visible; }
+    .pf-bar { display: none; }
+    .pf .pf-close { right: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .pf * { transition: none !important; } }
+</style>
+
+<section class="pf" aria-label="Portfolio">
+
+  <div class="pf-col pf-videos" role="region" aria-label="Film" tabindex="-1">
+    <div class="pf-grid">
+
+      <!-- One <article> per video. The <video> is the silent loop; data-video is what plays when clicked. It takes an .mp4 file, or a YouTube / Vimeo EMBED link. -->
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/qdyy8xhmL9M?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/reel.mp4" poster="assets/loops/reel.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play ACTING REEL"></button>
+        </div>
+        <div class="pf-text">
+          <h3>ACTING REEL</h3>
+          <p>4min.</p>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/hsr-pP_u18k?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/when-were-back.mp4" poster="assets/loops/when-were-back.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play WHEN WE'RE BACK"></button>
+        </div>
+        <div class="pf-text">
+          <h3>WHEN WE'RE BACK</h3>
+          <p>Short Film. 18min.</p>
+          <div class="pf-long">
+            <p>Holly and Louise, longtime friends from university, rediscover their friendship while on holiday with their respective partners, Jake and Logan. Bad banter and miscommunication quickly cloud this quiet reunion.</p>
+            <p>Created in ensemble by George Airey, Lucy Doig, Jackson Kienitz, and Ariela Nazar-Rosen, at the Royal Conservatoire of Scotland, 2023.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/5eeNWuarC-E?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/speech-writer.mp4" poster="assets/loops/speech-writer.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play THE SPEECH WRITER"></button>
+        </div>
+        <div class="pf-text">
+          <h3>THE SPEECH WRITER</h3>
+          <p>Solo-Performance. 22min.</p>
+          <div class="pf-long">
+            <p>A portrait of a political aide, who, assuming different alter-egos, writes speeches for multiple public figures.</p>
+            <p>Written, Directed, and Performed by Jackson Kienitz.</p>
+            <p>Developed &amp; filmed during Spring 2021, as part of my senior thesis in solo-performance, within the theatre department of Columbia University.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/k-xrYZmFUME?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/pinkie.mp4" poster="assets/loops/pinkie.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play PINKIE: A SPOUSAL BALLET"></button>
+        </div>
+        <div class="pf-text">
+          <h3>PINKIE: A SPOUSAL BALLET</h3>
+          <p>Comedic Dance. 3min.</p>
+          <div class="pf-long">
+            <p>By Karin Hoelzl and Jackson Kienitz.</p>
+            <p>Music is "Hotel Etoiles" from Swing Slow by Haruomi Hosono and Miharu Koshi.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/MbtISLTGcSY?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/vino-dolce.mp4" poster="assets/loops/vino-dolce.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play VINO DOLCE"></button>
+        </div>
+        <div class="pf-text">
+          <h3>VINO DOLCE</h3>
+          <p>Dance. 3min.</p>
+          <div class="pf-long">
+            <p>Performances by The Kienitz's.<br>Created by Jackson Kienitz (one of the Kienitz's).<br>Music by Esquivel!</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/v3J1gPtNaas?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/jeremiah.mp4" poster="assets/loops/jeremiah.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play Jeremiah-Open-Mic-7-17-20.mp4"></button>
+        </div>
+        <div class="pf-text">
+          <h3>Jeremiah-Open-Mic-7-17-20.mp4</h3>
+          <p>Parody. 3min.</p>
+          <div class="pf-long">
+            <p>This video is about Jeremiah Open Mic 7 17 20.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="pf-tile" data-video="https://www.youtube.com/embed/6SAdh6b1bvE?rel=0&amp;modestbranding=1">
+        <div class="pf-media">
+          <video class="pf-loop" src="assets/loops/barbie.mp4" poster="assets/loops/barbie.jpg" muted loop playsinline preload="none"></video>
+          <button class="pf-play" type="button" aria-label="Play Streamer RIPS into Barbie over BROKEN game!"></button>
+        </div>
+        <div class="pf-text">
+          <h3>Streamer RIPS into Barbie over BROKEN game!</h3>
+          <p>Parody. 3min.</p>
+          <div class="pf-long">
+            <p>ive had enough of this fcking game... fix it matttel inc. LISTEN to your fanbase and FIX IT</p>
+            <p>Edited with Barbie Video Mixer.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
   </div>
 
-  <div class="acting-stills-container">
-  <h1>STILLS</h1>
-  <details open>
-    <summary><i>THE SUMMONING OF EVERYMAN. 2023.</i></summary>
-    <div class="stills-item">
-        <br>
-        <a href="images/everyman-ending.jpg" target="_blank">
-          <center><img src="images/everyman-ending-thumb.jpg" alt="Final Mise-en-Scene of Everyman" width="90%"></center>
-          <p id="stills-caption">Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Robbie McFadzean.</p>
-        </a>
-    </div>
-    <br>
-    <div class="stills-item">
-        <a href="images/everyman-fellowship.jpg" target="_blank">
-          <center><img src="images/everyman-fellowship-thumb.jpg" alt="Jackson Kienitz as Everyman, Smiling" width="90%"></center>
-          <p id="stills-caption">Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Jacob Martin.</p>
-        </a>
-    </div>
-    <br>
-    <div class="stills-item">
-      <a href="images/everyman-feeble.jpg" target="_blank">
-        <center><img src="images/everyman-feeble-thumb.jpg" alt="Jackson Kienitz as Everyman, Crying" width="90%"></center>
-        <p id="stills-caption">Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Robbie McFadzean.</p>
-      </a>
-    </div>
-  </details>
-    <details open>
-    <summary><i>FILM STILLS</i></summary>
-    <div class="stills-item">
-        <br>
-        <a href="images/movie-sinkholes.jpeg" target="_blank">
-          <center><img src="images/movie-sinkholes.jpeg" alt="Film Still from Sinkholes" width="90%"></center>
-          <p id="stills-caption">Still from surrealist feature "Sinkholes"<br>Directed by Graham Cooper.</p>
-        </a>
-    </div>
-    <br>
-    <div class="stills-item">
-        <a href="images/movie-jackson-sinkholes.jpeg" target="_blank">
-          <center><img src="images/movie-jenny-jump-rd.jpeg" alt="Film Still from Jenny Jump Rd." width="90%"></center>
-          <p id="stills-caption">Still from short film  "Jenny Jump Rd."<br>Directed by Jackson Kienitz</p>
-        </a>
-    </div>
-    <br>
-    <div class="stills-item">
-      <a href="images/movie-to-the-moon.jpeg" target="_blank">
-        <center><img src="images/movie-to-the-moon.jpeg" alt="Film Still from To the Moon" width="90%"></center>
-        <p id="stills-caption">Still from short film  "To the Moon"<br>Directed by Paul Pierantozzi</p>
-      </a>
-    </div>
-  </details>
-  <details open>
-    <summary>HEADSHOTS</summary>
-    <div class="stills-item">
-      <br>
-      <a href="images/headshot-kienitz-fullsize.jpg" target="_blank">
-        <center><img src="images/headshot-kienitz-thumb.jpg" alt="Jackson Kienitz's Headshot" width="90%"></center>
-        <p id="stills-caption">Photo by Karin Hoelzl.</p>
-      </a>
-    </div>
-    <div class="stills-item">
-      <br>
-      <a href="images/headshot-alt.jpeg" target="_blank">
-        <center><img src="images/headshot-alt-thumb.jpeg" alt="Jackson Kienitz's Headshot" width="90%"></center>
-        <p id="stills-caption">Photo by Karin Hoelzl.</p>
-      </a>
-    </div>
-  </details>
-  </div>
-</div>
-    <!--
-    <div class="videos-container">
-      <div class="videos-item">
-        <details>
-          <summary><i>THE SPEECH WRITER</i>. Solo-Performance.</i> 22min.</summary>
-          <br>
-          <iframe width="512" height="288"
-          src="https://www.youtube.com/embed/5eeNWuarC-E?rel=0&amp;modestbranding=1"
-            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-            clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-          </iframe>
-<br>
-<br>
-A portrait of a political aide, who, assuming different alter-egos, writes speeches for multiple public figures.<br>
-<br>
-Written, Directed, and Performed by Jackson Kienitz.<br>
-<br>
-Developed & filmed during Spring 2021, as part of my senior thesis in solo-performance,
-within the theatre department of Columbia University.<br>
-<br>
-        </details>
-      </div>
-      <div class="videos-item">
-        <details>
-          <summary><i>VINO DOLCE</i>. Dance. 3min.</summary>
-<br>
-<iframe width="512" height="288"
-src="https://www.youtube.com/embed/MbtISLTGcSY?rel=0&amp;modestbranding=1"
-  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-  clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe>
-Performances by The Kienitz's.<br>
-Created by Jackson Kienitz (one of the Kienitz's).<br>
-Music by Esquivel!<br>
-<br>
-        </details>
-      </div>
-      <div class="videos-item">
-        <details>
-          <summary><i>Jeremiah-Open-Mic-7-17-20.mp4</i>. Parody. 3min.</summary>
-<br>
-<iframe width="512" height="288"
-src="https://www.youtube.com/embed/v3J1gPtNaas?rel=0&amp;modestbranding=1"
-  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-  clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe>
-<br>
-This video is about Jeremiah Open Mic 7 17 20.<br>
-<br>
-        </details>
-      </div>
-      <div class="videos-item">
+  <div class="pf-bar" role="separator" aria-orientation="vertical" aria-label="Resize columns" tabindex="0"></div>
 
-        <details>
-          <summary><i>Streamer RIPS into Barbie over BROKEN game!</i>. Parody. 3min.</summary>
-<br>
-<iframe width="512" height="288"
-src="https://www.youtube.com/embed/6SAdh6b1bvE?rel=0&amp;modestbranding=1"
-  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-  clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-</iframe>
-<br>
-&emsp;&emsp;          ive had enough of this fcking game... fix it matttel inc. LISTEN to your fanbase and FIX IT <br>
-<br>
-&emsp;&emsp;          Edited with Barbie Video Mixer.<br>
-<br>
-        </details>
-      </div>
-    </div> -->
+  <div class="pf-col pf-stills is-feed" role="region" aria-label="Stills" tabindex="0">
+    <div class="pf-grid">
+      <figure>
+        <a href="images/movie-t%26c2.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/town-and-city-1.jpg" width="1400" height="849" alt="Film still from Town &amp; City">
+          <figcaption>Still from 16mm feature <i>Town &amp; City</i><br>Directed by Toshin Rao.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/movie-t%26c1.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/town-and-city-2.jpg" width="1400" height="845" alt="Film still from Town &amp; City">
+          <figcaption>Still from 16mm feature <i>Town &amp; City</i><br>Directed by Toshin Rao.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/movie-to-the-moon.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/to-the-moon.jpg" width="1400" height="1050" alt="Film still from To the Moon">
+          <figcaption>Still from short film <i>To the Moon</i><br>Directed by Paul Pierantozzi.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/movie-sinkholes.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/sinkholes.jpg" width="1400" height="963" alt="Film still from Sinkholes">
+          <figcaption>Still from surrealist feature <i>Sinkholes</i><br>Directed by Graham Cooper.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/movie-jenny-jump-rd.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/jenny-jump-rd.jpg" width="1400" height="788" alt="Film still from Jenny Jump Rd.">
+          <figcaption>Still from short film <i>Jenny Jump Rd.</i><br>Directed by Jackson Kienitz.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/everyman-ending.jpg" target="_blank" rel="noopener">
+          <img src="assets/stills/everyman-ending.jpg" width="1400" height="933" alt="Final mise-en-scène of The Summoning of Everyman">
+          <figcaption>Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Robbie McFadzean.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/everyman-fellowship.jpg" target="_blank" rel="noopener">
+          <img src="assets/stills/everyman-fellowship.jpg" width="1365" height="2048" alt="Jackson Kienitz as Everyman, smiling">
+          <figcaption>Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Jacob Martin.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/everyman-feeble.jpg" target="_blank" rel="noopener">
+          <img src="assets/stills/everyman-feeble.jpg" width="1400" height="933" alt="Jackson Kienitz as Everyman, crying">
+          <figcaption>Jackson Kienitz as Everyman.<br>Directed by Marc Silberschatz. Photo by Robbie McFadzean.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/headshot-kienitz-fullsize.jpg" target="_blank" rel="noopener">
+          <img src="assets/stills/headshot-1.jpg" width="1400" height="2100" alt="Jackson Kienitz's headshot">
+          <figcaption>Photo by Karin Hoelzl.</figcaption>
+        </a>
+      </figure>
+      <figure>
+        <a href="images/headshot-alt.jpeg" target="_blank" rel="noopener">
+          <img src="assets/stills/headshot-2.jpg" width="1400" height="2099" alt="Jackson Kienitz's headshot">
+          <figcaption>Photo by Karin Hoelzl.</figcaption>
+        </a>
+      </figure>
+    </div>
   </div>
-  </div>
-  </main>
+
+</section>
+
+<script>
+(() => {
+  const pf = document.querySelector('.pf');
+  const bar = pf.querySelector('.pf-bar');
+  const videos = pf.querySelector('.pf-videos');
+  const stills = pf.querySelector('.pf-stills');
+  const tiles = [...pf.querySelectorAll('.pf-tile')];
+  const phone = matchMedia('(max-width: 719px)');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---- Column widths ---- */
+  const START = 2 / 3, MIN = 0.2, MAX = 0.8;
+  // Tiles per row, from the share of the width a column has
+  const perRow = share => phone.matches || share < 0.45 ? 1 : share < 0.74 ? 2 : 3;
+  let split = START, grab = 0;
+
+  function setColumns(col, share) {
+    const n = perRow(share);
+    col.style.setProperty('--pf-cols', n);
+    col.classList.toggle('is-feed', n === 1);
+  }
+
+  function setSplit(value) {
+    split = Math.min(MAX, Math.max(MIN, value));
+    pf.style.setProperty('--pf-split', split);
+    setColumns(videos, split);
+    setColumns(stills, 1 - split);
+    bar.setAttribute('aria-valuemin', MIN * 100);
+    bar.setAttribute('aria-valuemax', MAX * 100);
+    bar.setAttribute('aria-valuenow', Math.round(split * 100));
+  }
+
+  bar.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    bar.setPointerCapture(e.pointerId);
+    grab = e.clientX - bar.getBoundingClientRect().left;
+    pf.classList.add('is-dragging');
+  });
+  bar.addEventListener('pointermove', e => {
+    if (!pf.classList.contains('is-dragging')) return;
+    const left = videos.getBoundingClientRect().left;
+    const right = stills.getBoundingClientRect().right;
+    const gutter = parseFloat(getComputedStyle(videos).paddingRight);
+    const gap = parseFloat(getComputedStyle(videos.querySelector('.pf-grid')).columnGap);
+    setSplit((e.clientX - grab - left - gutter - gap) / (right - left - bar.offsetWidth - 2 * gutter - gap));
+  });
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture'])
+    bar.addEventListener(type, () => pf.classList.remove('is-dragging'));
+  bar.addEventListener('dblclick', () => setSplit(START));
+  bar.addEventListener('keydown', e => {
+    const step = { ArrowLeft: -0.05, ArrowRight: 0.05 }[e.key];
+    if (step) { e.preventDefault(); setSplit(split + step); }
+  });
+  phone.addEventListener('change', () => setSplit(split));
+
+  /* ---- Fill whatever height is left between the header and footer ---- */
+  function fit() {
+    const box = pf.getBoundingClientRect();
+    const above = box.top + scrollY;
+    const below = document.body.getBoundingClientRect().bottom - box.bottom;
+    // A lot of content below means it isn't just a footer, so let the page scroll to it.
+    pf.style.setProperty('--pf-around', above + (below < innerHeight / 4 ? below : 0) + 'px');
+  }
+  addEventListener('resize', fit);
+  addEventListener('load', fit);
+  document.fonts.ready.then(fit);
+  new ResizeObserver(fit).observe(document.body);   // the header grows as its font and signature load
+
+  /* ---- Photo credits on touch screens: first tap shows the credit, second opens the photo ---- */
+  const touch = matchMedia('(hover: none)');
+  pf.addEventListener('click', e => {
+    if (!touch.matches) return;
+    const tapped = e.target.closest('.pf-stills figure');
+    if (tapped && !tapped.classList.contains('show-credit')) e.preventDefault();
+    stills.querySelectorAll('figure').forEach(f => f.classList.toggle('show-credit', f === tapped));
+  });
+
+  /* ---- Expanding tiles ---- */
+  let open = null, scrollBefore = 0;
+
+  // Loops download and play only while on screen, and stop behind an open video.
+  const onScreen = new Set();
+  function runLoop(loop) {
+    const play = onScreen.has(loop) && !calm.matches && loop.closest('.pf-tile') !== open;
+    if (play) loop.play().catch(() => {});   // if the browser blocks it, the still image stays
+    else loop.pause();
+  }
+  const watcher = new IntersectionObserver(entries => entries.forEach(e => {
+    onScreen[e.isIntersecting ? 'add' : 'delete'](e.target);
+    runLoop(e.target);
+  }));
+  pf.querySelectorAll('.pf-loop').forEach(loop => { loop.muted = true; watcher.observe(loop); });
+
+  function player(src) {
+    const isFile = /\.(mp4|webm|mov|m4v)(\?|#|$)/i.test(src);
+    const el = document.createElement(isFile ? 'video' : 'iframe');
+    el.className = 'pf-player';
+    if (isFile) {
+      el.controls = el.autoplay = el.playsInline = true;
+      el.src = src;
+    } else {
+      el.allow = 'autoplay; fullscreen; picture-in-picture';
+      el.allowFullscreen = true;
+      el.referrerPolicy = 'strict-origin-when-cross-origin';   // YouTube refuses to play without it
+      el.title = 'Video player';
+      el.src = src + (src.includes('?') ? '&' : '?') + 'autoplay=1';
+    }
+    return el;
+  }
+
+  function collapse() {
+    open.classList.remove('is-open');
+    open.querySelectorAll('.pf-player, .pf-close').forEach(el => el.remove());
+    const loop = open.querySelector('.pf-loop');
+    open = null;
+    runLoop(loop);
+  }
+
+  function expand(tile) {
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'pf-close';
+    close.setAttribute('aria-label', 'Close video');
+    close.addEventListener('click', e => { e.stopPropagation(); toggle(null); });
+    tile.querySelector('.pf-text').append(close);
+    tile.querySelector('.pf-media').append(player(tile.dataset.video));
+    tile.classList.add('is-open');
+    open = tile;
+    runLoop(tile.querySelector('.pf-loop'));
+  }
+
+  // Open `tile` (or close everything if null), then glide each tile from its old spot to its new one.
+  function toggle(tile) {
+    const before = tiles.map(t => t.getBoundingClientRect());
+    const previous = open;
+    const feed = videos.classList.contains('is-feed');
+    if (!previous) scrollBefore = videos.scrollTop;
+    if (previous) collapse();
+    if (tile) expand(tile);
+
+    if (phone.matches) (tile || previous).scrollIntoView({ block: 'nearest' });
+    else if (!feed) videos.scrollTop = tile ? 0 : scrollBefore;
+    else if (tile) {
+      const gap = tile.getBoundingClientRect().top - videos.getBoundingClientRect().top;
+      videos.scrollTop += gap - 24;
+    }
+
+    (tile ? tile.querySelector('.pf-close') : previous.querySelector('.pf-play')).focus({ preventScroll: true });
+
+    if (calm.matches) return;
+    tiles.forEach((t, i) => {
+      const a = before[i], b = t.getBoundingClientRect();
+      const dx = a.left - b.left, dy = a.top - b.top, s = a.width / b.width;
+      if (!dx && !dy && s === 1) return;
+      t.style.zIndex = t === tile ? 1 : '';
+      t.animate(
+        [{ transformOrigin: '0 0', transform: `translate(${dx}px, ${dy}px) scale(${s})` }, { transformOrigin: '0 0', transform: 'none' }],
+        { duration: 380, easing: 'cubic-bezier(.2, .8, .2, 1)' }
+      );
+    });
+  }
+
+  tiles.forEach(tile => tile.addEventListener('click', () => { if (tile !== open) toggle(tile); }));
+  pf.addEventListener('keydown', e => { if (e.key === 'Escape' && open) toggle(null); });
+
+  setSplit(START);
+  fit();
+})();
+</script>
+<!-- ============ END VIDEOS + STILLS ============ -->
+
   <footer>
     <ul>
       <li><a href="index.html">About</a>&nbsp•&nbsp</li>
@@ -291,9 +578,3 @@ src="https://www.youtube.com/embed/6SAdh6b1bvE?rel=0&amp;modestbranding=1"
     <p>© 2026 Jackson Kienitz</p>
   </footer>
 </html>
-
-
-<!-- ?rel=0&amp;modestbranding=1
-          ^ add to end of youtube links to remove branding, and only show my channel videos
-
--->
